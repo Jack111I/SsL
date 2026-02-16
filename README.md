@@ -436,9 +436,6 @@ Contributions are welcome! If you know of additional security tools or platforms
 
 ---
 
-## 📄 License
-
-This repository is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
